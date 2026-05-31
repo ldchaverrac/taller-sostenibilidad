@@ -11,8 +11,7 @@
 ## Como correr los tests
 
 El proyecto no tiene dependencias de ejecucion; solo `pytest` para las pruebas.
-Si tu Python de sistema bloquea `pip install` (PEP 668, comun en Arch/Debian),
-usa un entorno virtual:
+Si tu Python de sistema bloquea `pip install` usa un entorno virtual:
 
 ```bash
 # 1. Crear el entorno virtual e instalar pytest
